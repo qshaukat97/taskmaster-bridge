@@ -1,0 +1,35 @@
+# Anchor
+.anchor
+target/
+test-ledger/
+.DS_Store
+
+# IDL
+**/*.so
+
+# Node
+node_modules/
+dist/
+package-lock.json
+yarn.lock
+
+# Rust
+**/*.rs.bk
+Cargo.lock
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+
